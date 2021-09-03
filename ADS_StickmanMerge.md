@@ -1,1 +1,1 @@
-||||{"is_show_ads":"1","android_app_id":"ca-app-pub-3940256099942544\~3347511713","android_banner_ad_unit_id":"ca-app-pub-3940256099942544/6300978111","ios_app_id":"ca-app-pub-3940256099942544\~3347511713","ios_banner_ad_unit_id":"ca-app-pub-3940256099942544/2934735716"}||||
+||||{"is_show_android_ads":"1","android_app_id":"ca-app-pub-3940256099942544\~3347511713","android_banner_ad_unit_id":"ca-app-pub-3940256099942544/6300978111","is_show_ios_ads":"1","ios_banner_ad_unit_id":"ca-app-pub-3940256099942544/2934735716"}||||
