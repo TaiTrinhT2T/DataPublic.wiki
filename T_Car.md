@@ -1,4 +1,4 @@
-||||{"t_car_is_show_android_ads":"0",
+||||{"t_car_is_show_android_ads":"1",
 "t_car_android_banner_ads":"ca-app-pub-6210129167067399/2798289276",
 "t_car_android_rewarded_x3_coin_level_complete":"ca-app-pub-6210129167067399/4491479040",
 "t_car_android_rewarded_free_rocket":"ca-app-pub-6210129167067399/3537490023",
