@@ -1,4 +1,4 @@
-||||{"is_show_android_admob_ads":"0",
+||||{"is_show_android_admob_ads":"1",
 "is_show_start_app_ads":"0",
 "is_use_banner_admob":"1",
 "is_use_video_admob":"1",
