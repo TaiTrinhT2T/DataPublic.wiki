@@ -22,6 +22,7 @@
 "android_unlock_spaceship_support_8":"ca-app-pub-6210129167067399/3594713238",
 "android_unlock_spaceship_support_9":"ca-app-pub-6210129167067399/8655468225",
 "android_unlock_spaceship_support_10":"ca-app-pub-6210129167067399/3403141549",
+"android_update_gun_before_ufo":"ca-app-pub-6210129167067399/6843347627",
 "is_show_ios_ads":"0",
 "ios_banner_ads":"ca-app-pub-3940256099942544/2934735716",
 "ios_rewarded_unlock_spaceship_1":"ca-app-pub-3940256099942544/1712485313",
