@@ -2,7 +2,7 @@
 "is_show_start_app_ads":"0",
 "is_use_banner_admob":"1",
 "is_use_video_admob":"1",
-"is_show_banner_admob":"0",
+"is_show_banner_admob":"1",
 "is_show_banner_start_app":"0",
 "android_banner_ads":"ca-app-pub-6210129167067399/2390971458",
 "android_rewarded_unlock_spaceship_1":"ca-app-pub-6210129167067399/9199922384",
