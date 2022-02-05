@@ -1,1 +1,1 @@
-||||{ "is_show_android_admob_ads":"0", "is_show_banner_admob":"0", "android_banner_ads":"", "android_rewarded_save_me":""}||||
+||||{ "is_show_android_admob_ads":"1", "is_show_banner_admob":"0", "android_banner_ads":"ca-app-pub-6210129167067399/9228404591", "android_rewarded_save_me":"ca-app-pub-6210129167067399/2038317894"}||||
