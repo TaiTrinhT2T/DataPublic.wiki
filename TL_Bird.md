@@ -1,0 +1,1 @@
+||||{ "is_show_android_admob_ads":"0", "is_show_banner_admob":"0", "android_banner_ads":"", "android_rewarded_save_me":""}||||
