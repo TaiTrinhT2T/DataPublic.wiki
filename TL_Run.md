@@ -1,1 +1,14 @@
-aaa
+||||{ 
+"is_show_android_admob_ads":"1",
+"is_show_banner_admob":"0",
+"android_banner_ads":"ca-app-pub-6210129167067399/1264042255",
+"android_rewarded_skip_level":"ca-app-pub-6210129167067399/4820143882",
+"android_rewarded_x2_gem":"ca-app-pub-6210129167067399/9377501840",
+"android_rewarded_x4_gem":"ca-app-pub-6210129167067399/7063163840",
+"android_rewarded_x6_gem":"ca-app-pub-6210129167067399/8665704338",
+"android_rewarded_unlock_pet_1":"ca-app-pub-6210129167067399/5366938796",
+"android_rewarded_unlock_pet_2":"ca-app-pub-6210129167067399/3862285434",
+"android_rewarded_unlock_pet_3":"ca-app-pub-6210129167067399/7418387060",
+"android_rewarded_get_gem_in_home":"ca-app-pub-6210129167067399/9349064762",
+"android_rewarded_get_gem_in_pet":"ca-app-pub-6210129167067399/8035983097"
+}||||
