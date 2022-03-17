@@ -1,5 +1,5 @@
 ||||{ 
-"is_show_android_admob_ads":"1",
+"is_show_android_admob_ads":"0",
 "is_show_banner_admob":"1",
 "android_banner_ads":"ca-app-pub-6210129167067399/1264042255",
 "android_rewarded_skip_level":"ca-app-pub-6210129167067399/4820143882",
