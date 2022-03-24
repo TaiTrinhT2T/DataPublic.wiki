@@ -1,6 +1,9 @@
 ||||{ 
-"is_show_android_admob_ads":"0",
+"is_show_android_admob_ads":"1",
 "is_show_banner_admob":"1",
+"is_show_change_car":"1",
+"is_show_ads_xen_ke":"1",
+"each_level_show_ads_xen_ke":"5",
 "android_banner_ads":"ca-app-pub-6210129167067399/1264042255",
 "android_rewarded_skip_level":"ca-app-pub-6210129167067399/4820143882",
 "android_rewarded_x2_gem":"ca-app-pub-6210129167067399/9377501840",
@@ -10,5 +13,10 @@
 "android_rewarded_unlock_pet_2":"ca-app-pub-6210129167067399/3862285434",
 "android_rewarded_unlock_pet_3":"ca-app-pub-6210129167067399/7418387060",
 "android_rewarded_get_gem_in_home":"ca-app-pub-6210129167067399/9349064762",
-"android_rewarded_get_gem_in_pet":"ca-app-pub-6210129167067399/8035983097"
+"android_rewarded_get_gem_in_pet":"ca-app-pub-6210129167067399/8035983097",
+"android_rewarded_get_gem_in_island":"ca-app-pub-6210129167067399/2829135284",
+"android_rewarded_change_car":"ca-app-pub-6210129167067399/6877913702",
+"android_rewarded_add_slot_chest":"ca-app-pub-6210129167067399/7889890278",
+"android_rewarded_x2_speed":"ca-app-pub-6210129167067399/9461992244",
+"android_rewarded_ads_xen_ke":"ca-app-pub-6210129167067399/4060178672"
 }||||
