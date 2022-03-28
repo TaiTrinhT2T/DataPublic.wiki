@@ -1,1 +1,1 @@
-||||{"is_show_android_ads":"0","android_banner_ad_unit_id":"ca-app-pub-2760387694961775/5020435032","android_rewarded_coin_shop_ad_unit_id":"ca-app-pub-2760387694961775/9598630831","android_rewarded_x2_coin_level_complete_ad_unit_id":"ca-app-pub-2760387694961775/1258118142","is_show_ios_ads":"0","ios_banner_ad_unit_id":"ca-app-pub-3940256099942544/2934735716","ios_rewarded_coin_shop_ad_unit_id":"ca-app-pub-3940256099942544/1712485313","ios_rewarded_x2_coin_level_complete_ad_unit_id":"ca-app-pub-3940256099942544/1712485313"}||||
+||||{"is_show_android_ads":"0"}||||
