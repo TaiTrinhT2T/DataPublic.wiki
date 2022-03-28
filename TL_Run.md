@@ -2,7 +2,7 @@
 "is_show_android_admob_ads":"1",
 "is_show_banner_admob":"1",
 "is_show_change_car":"1",
-"is_show_ads_xen_ke":"1",
+"is_show_ads_xen_ke":"0",
 "each_level_show_ads_xen_ke":"5",
 "android_banner_ads":"ca-app-pub-2760387694961775/7763071226",
 "android_rewarded_skip_level":"ca-app-pub-2760387694961775/7122290432",
