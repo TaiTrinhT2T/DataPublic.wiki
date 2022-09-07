@@ -2,5 +2,16 @@
 "is_show_android_admob_ads":"1",
 "level_show_rate":"4,10,26,56,100,186",
 "time_show_next_inter_ads":"60",
-"level_count_ads":"3"
+"start_correct_picture":"10",
+"delta_correct_picture":"5",
+"start_math_puzzle":"4",
+"delta_math_puzzle":"3",
+"start_fill_water":"4",
+"delta_fill_water":"3",
+"start_pinball":"4",
+"delta_pinball":"3",
+"start_fill_sign":"4",
+"delta_fill_sign":"3",
+"start_find_difference":"10",
+"delta_find_difference":"6"
 }||||
