@@ -7,5 +7,5 @@
 "type_banner":"1",
 "start_ads_inter":"1",
 "time_show_next_inter_ads":"60",
-"is_Show_No_Connection":"0"
+"is_Show_No_Connection":"1"
 }||||
