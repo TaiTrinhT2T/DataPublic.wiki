@@ -5,5 +5,6 @@
 "type_banner":"1",
 "start_ads_inter":"2",
 "time_show_next_inter_ads":"60",
-"is_Show_No_Connection":"1"
+"is_Show_No_Connection":"1",
+"level_show_rate":"4,10,26,56,100,186"
 }||||
