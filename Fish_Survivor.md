@@ -1,7 +1,7 @@
 ||||{ 
 "is_show_android_admob_ads":"1",
 "is_show_banner_admob":"1",
-"each_level_show_ads_xen_ke":"2",
+"each_level_show_ads_xen_ke":"1",
 "type_banner":"1",
 "start_ads_inter":"2",
 "time_show_next_inter_ads":"30",
