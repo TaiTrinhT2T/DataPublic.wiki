@@ -8,7 +8,7 @@
 "is_Show_No_Connection":"0",
 "level_show_rate":"4,10,26,56,100,186",
 "is_show_inter_ads_by_time":"1",
-"type_ads":"0",
+"type_ads":"1",
 "is_on_fighting_boss":"1",
 "time_total":"100",
 "time_start_spawn_coin":"90",
