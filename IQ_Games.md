@@ -1,5 +1,5 @@
 ||||{ 
-"is_show_android_admob_ads":"1",
+"is_show_android_admob_ads":"0",
 "level_show_rate":"4,10,26,56,100,186",
 "time_show_next_inter_ads":"3600",
 "start_correct_picture":"1000",
