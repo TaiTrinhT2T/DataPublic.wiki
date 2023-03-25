@@ -12,7 +12,7 @@
 "type_ads":"0",
 "is_on_fighting_boss":"0",
 "is_on_collect_puzzle":"0",
-"is_on_fish_follow":"1",
+"is_on_fish_follow":"0",
 "time_total":"100",
 "time_start_spawn_coin":"90",
 "time_start_spawn_bomb":"80",
