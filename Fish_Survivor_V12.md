@@ -10,7 +10,7 @@
 "level_show_rate":"4,10,26,56,100,186",
 "is_show_inter_ads_by_time":"1",
 "type_ads":"0",
-"is_on_fighting_boss":"0",
+"is_on_fighting_boss":"1",
 "is_on_collect_puzzle":"1",
 "is_on_fish_follow":"0",
 "time_total":"80",
