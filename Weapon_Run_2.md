@@ -1,0 +1,13 @@
+||||{ 
+"is_show_android_admob_ads":"1",
+"is_show_banner_admob":"1",
+"each_level_show_ads_xen_ke":"1",
+"type_banner":"1",
+"start_ads_inter":"2",
+"time_show_next_inter_ads":"30",
+"level_start_show_no_connection":"2",
+"is_Show_No_Connection":"1",
+"level_show_rate":"4,10,26,56,100,186",
+"is_show_inter_ads_by_time":"1",
+"type_ads":"0"
+}||||
