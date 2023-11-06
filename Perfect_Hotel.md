@@ -5,7 +5,7 @@
 "each_level_show_ads_xen_ke":"1",
 "type_banner":"1",
 "start_ads_inter":"75",
-"time_show_next_inter_ads":"30",
+"time_show_next_inter_ads":"10",
 "is_Show_No_Connection":"0",
 "level_start_show_no_connection":"1",
 "level_show_rate":"4,10,26,56,100,186",
