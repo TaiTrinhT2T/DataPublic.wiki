@@ -10,5 +10,5 @@
 "level_show_rate":"6,10,26,56,100,186",
 "is_show_inter_ads_by_time":"1",
 "type_ads":"1",
-"type_banner_ads":"1"
+"type_banner_ads":"0"
 }||||
