@@ -7,7 +7,7 @@
 "start_ads_inter":"2",
 "time_show_next_inter_ads":"30",
 "is_Show_No_Connection":"1",
-"level_start_show_no_connection":"1",
+"level_start_show_no_connection":"2",
 "level_show_rate":"4,10,26,56,100,186",
 "is_show_inter_ads_by_time":"1",
 "type_ads":"0"
