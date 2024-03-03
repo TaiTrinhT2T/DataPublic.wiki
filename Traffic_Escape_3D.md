@@ -4,7 +4,7 @@
 "is_show_native_admob":"0",
 "each_level_show_ads_xen_ke":"1",
 "type_banner":"1",
-"start_ads_inter":"2",
+"start_ads_inter":"3",
 "time_show_next_inter_ads":"30",
 "is_Show_No_Connection":"1",
 "level_start_show_no_connection":"2",
