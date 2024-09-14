@@ -11,7 +11,7 @@
 "level_show_rate":"4,10,26,56,100,186",
 "is_show_inter_ads_by_time":"1",
 "type_ads":"0",
-"number_destroy_hexa":"15",
+"number_destroy_hexa":"12",
 "max_point_middle":"150",
 "max_point":"200"
 }||||
