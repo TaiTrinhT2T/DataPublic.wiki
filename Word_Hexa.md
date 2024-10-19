@@ -1,4 +1,4 @@
 ||||{
 "is_on_word_2":"0",
-"time_break":"90"
+"time_break":"80"
 }||||
